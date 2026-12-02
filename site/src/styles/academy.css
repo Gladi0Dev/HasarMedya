@@ -1,0 +1,700 @@
+/* Academy pages. Loaded together with the Academy chunk. */
+
+.academy__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ---------- Course list ---------- */
+
+.acad-grid {
+  display: grid;
+  gap: 20px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 760px) {
+  .acad-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.acad-card > .panel__body {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  height: 100%;
+}
+
+.acad-card__title {
+  font-size: var(--fs-md);
+  line-height: 1.25;
+}
+
+.acad-card__title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* The whole card is the click target. */
+.acad-card__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.acad-card__title a:hover {
+  color: var(--phosphor-hi);
+}
+
+.acad-card__summary {
+  color: var(--ink-2);
+}
+
+.acad-card__progress {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.acad-card__count {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+.acad-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+.acad-level--beginner {
+  color: var(--ok);
+}
+
+.acad-level--intermediate {
+  color: var(--amber);
+}
+
+.acad-level--advanced {
+  color: var(--signal-soft);
+}
+
+.acad-tag--done {
+  color: var(--ok);
+}
+
+.acad-tag--quiz {
+  color: var(--amber);
+}
+
+/* ---------- Progress bar ---------- */
+
+.acad-bar {
+  height: 4px;
+  background: rgba(111, 227, 232, 0.14);
+  overflow: hidden;
+}
+
+.acad-bar span {
+  display: block;
+  height: 100%;
+  background: var(--phosphor);
+  transform-origin: left;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.acad-bar.is-full span {
+  background: var(--ok);
+}
+
+/* ---------- Course page ---------- */
+
+.acad-done {
+  margin-top: 24px;
+}
+
+.acad-done p {
+  color: var(--ink-2);
+}
+
+.acad-done strong {
+  color: var(--amber);
+}
+
+.acad-course {
+  margin-top: 28px;
+}
+
+.acad-course__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 10px;
+}
+
+.acad-course__head .side-title {
+  margin: 0;
+}
+
+.acad-lessons {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acad-lessons li + li {
+  border-top: 1px solid var(--line);
+}
+
+.acad-lesson-link {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 2px 12px;
+  align-items: baseline;
+  margin-inline: -14px;
+  padding: 14px;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.25s var(--ease-out);
+}
+
+.acad-lesson-link:hover {
+  background: rgba(111, 227, 232, 0.06);
+}
+
+.acad-lesson-link__num {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.is-done .acad-lesson-link__num {
+  color: var(--ok);
+}
+
+.acad-lesson-link__title {
+  font-weight: 500;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.acad-lesson-link__meta {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+/* ---------- Lesson page ---------- */
+
+.acad-lesson {
+  margin-top: 24px;
+}
+
+.acad-prose {
+  max-width: 42rem;
+  line-height: 1.75;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.acad-prose > * + * {
+  margin-top: 1.1em;
+}
+
+.acad-prose ul {
+  padding-left: 1.3em;
+}
+
+.acad-prose li + li {
+  margin-top: 0.4em;
+}
+
+.acad-prose li::marker {
+  color: var(--phosphor);
+}
+
+.acad-figure {
+  margin-inline: 0;
+  max-width: 100%;
+  background: var(--hull);
+  border: 1px solid var(--line-strong);
+  padding: 6px;
+}
+
+.acad-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  /* Reserve the space before the picture loads so the lesson doesn't jump. */
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--hull);
+}
+
+.acad-figure figcaption {
+  padding: 8px 4px 2px;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+
+.acad-figure--missing {
+  padding: 24px 12px;
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+  text-align: center;
+  border-style: dashed;
+}
+
+.acad-activity {
+  margin-top: 24px;
+}
+
+.acad-activity > .panel__body {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.acad-activity p {
+  color: var(--ink-2);
+}
+
+.acad-passed {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---------- Quiz ---------- */
+
+.acad-quiz {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.acad-question {
+  min-width: 0;
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: rgba(11, 18, 32, 0.5);
+}
+
+.acad-question legend {
+  padding-inline: 6px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.acad-question__num {
+  color: var(--phosphor);
+}
+
+.acad-question.is-right {
+  border-color: var(--ok);
+}
+
+.acad-question.is-wrong {
+  border-color: var(--signal);
+}
+
+.acad-question__verdict {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.is-right > .acad-question__verdict {
+  color: var(--ok);
+}
+
+.is-wrong > .acad-question__verdict {
+  color: var(--signal-soft);
+}
+
+.acad-choices {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.acad-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgba(111, 227, 232, 0.22);
+  background: rgba(11, 18, 32, 0.7);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.25s var(--ease-out), background-color 0.25s var(--ease-out);
+}
+
+.acad-choice input {
+  flex: none;
+  margin-top: 0.3em;
+  accent-color: var(--phosphor);
+}
+
+.acad-choice:hover {
+  border-color: var(--line-strong);
+}
+
+.acad-choice.is-on {
+  border-color: var(--phosphor);
+  background: rgba(111, 227, 232, 0.1);
+}
+
+.acad-choice:focus-within {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 2px;
+}
+
+fieldset:disabled .acad-choice {
+  cursor: default;
+}
+
+.acad-result {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--line-strong);
+}
+
+.acad-result.is-pass {
+  border-color: var(--ok);
+  background: rgba(79, 209, 139, 0.08);
+}
+
+.acad-result.is-fail {
+  border-color: var(--signal);
+  background: rgba(255, 61, 84, 0.08);
+}
+
+.acad-result__title {
+  font-size: var(--fs-md);
+}
+
+.acad-result.is-pass .acad-result__title {
+  color: var(--ok);
+}
+
+.acad-result.is-fail .acad-result__title {
+  color: var(--signal-soft);
+}
+
+.acad-result .row-actions {
+  margin-top: 8px;
+}
+
+/* ---------- Previous / next ---------- */
+
+.acad-pager {
+  display: grid;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+@media (min-width: 600px) {
+  .acad-pager {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.acad-pager__link {
+  display: grid;
+  gap: 2px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color 0.25s var(--ease-out), background-color 0.25s var(--ease-out);
+}
+
+.acad-pager__link--next {
+  text-align: right;
+}
+
+@media (min-width: 600px) {
+  .acad-pager__link--next {
+    grid-column: 2;
+  }
+}
+
+.acad-pager__link:hover {
+  border-color: var(--line-strong);
+  background: rgba(111, 227, 232, 0.06);
+}
+
+.acad-pager__dir {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+/* ---------- Animations off ---------- */
+
+:root.still .acad-bar span {
+  transition: none;
+}
+
+/* ---------- Instructor application ---------- */
+
+.acad-apply-link {
+  margin: 12px 0 0;
+}
+
+.acad-apply__status,
+.acad-apply__form {
+  margin-top: 24px;
+}
+
+.acad-apply__summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  margin: 12px 0 0;
+  color: var(--ink-2);
+}
+
+.acad-apply__summary dt {
+  font-weight: 600;
+}
+
+.acad-apply__summary dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.acad-apply__note {
+  margin: 12px 0 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Recording check ---------- */
+
+.acad-check-card {
+  margin-top: 24px;
+}
+
+.acad-check-card > .panel__body {
+  display: grid;
+  gap: 10px;
+}
+
+.acad-check-link {
+  margin: 20px 0 0;
+  font-size: var(--fs-sm);
+}
+
+.acad-check {
+  margin-top: 24px;
+}
+
+.acad-check > .panel__body {
+  display: grid;
+  gap: 14px;
+}
+
+.acad-check p {
+  color: var(--ink-2);
+}
+
+.acad-check__privacy {
+  font-weight: 600;
+  color: var(--phosphor-hi);
+}
+
+.acad-check__file {
+  max-width: 100%;
+}
+
+.acad-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.acad-table th,
+.acad-table td {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.acad-table th {
+  padding-right: 16px;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+
+.acad-table td {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.acad-findings {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acad-finding {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-strong);
+  border-left-width: 4px;
+}
+
+.acad-finding__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.acad-finding__fix {
+  margin: 0;
+}
+
+/* The level word is always printed; the colour only backs it up. */
+.acad-finding.is-ok {
+  border-color: var(--ok);
+}
+
+.acad-finding.is-ok .acad-finding__level {
+  color: var(--ok);
+}
+
+.acad-finding.is-warn {
+  border-color: var(--amber);
+}
+
+.acad-finding.is-warn .acad-finding__level {
+  color: var(--amber);
+}
+
+.acad-finding.is-problem {
+  border-color: var(--signal);
+  background: rgba(255, 61, 84, 0.08);
+}
+
+.acad-finding.is-problem .acad-finding__level {
+  color: var(--signal-soft);
+}
+
+.acad-check__scope {
+  display: grid;
+  gap: 6px;
+  padding-top: 8px;
+  font-size: var(--fs-sm);
+}
+
+.acad-check__scope-title {
+  font-size: var(--fs-base);
+}
+
+.acad-check__scope p {
+  margin: 0;
+}
+
+.acad-check__reply {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  border: 1px solid var(--line-strong);
+  white-space: pre-line;
+}
+
+.acad-check__reply p {
+  margin: 0;
+  color: var(--ink);
+}
+
+.acad-check__answer:empty {
+  display: none;
+}
+
+.acad-check__unavailable {
+  margin: 0;
+}
+
+/* ---------- Covers ---------- */
+
+/* 16:9 picture with a dark fade, so the text that follows stays readable. */
+.cover-img {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--hull-2);
+}
+
+.cover-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cover-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 8, 15, 0) 40%, rgba(5, 8, 15, 0.85) 100%);
+  pointer-events: none;
+}
+
+.acad-card__cover {
+  margin: -2px -2px 2px;
+}
+
+/* Small cover at the end of a lesson row. */
+.acad-lesson-link.has-cover {
+  grid-template-columns: 2rem minmax(0, 1fr) 72px;
+}
+
+.acad-lesson-link__cover {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  width: 72px;
+}
+
+@media (max-width: 400px) {
+  .acad-lesson-link.has-cover {
+    grid-template-columns: 2rem minmax(0, 1fr) 56px;
+  }
+
+  .acad-lesson-link__cover {
+    width: 56px;
+  }
+}

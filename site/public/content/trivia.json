@@ -1,0 +1,721 @@
+[
+  {
+    "id": "tetris",
+    "category": "games",
+    "question": {
+      "en": "Who designed Tetris?",
+      "tr": "Tetris’i hangi programcı tasarladı?"
+    },
+    "options": [
+      {
+        "en": "Alexey Pajitnov"
+      },
+      {
+        "en": "Shigeru Miyamoto"
+      },
+      {
+        "en": "Hideo Kojima"
+      },
+      {
+        "en": "Markus Persson"
+      }
+    ],
+    "explanation": {
+      "en": "Pajitnov wrote Tetris in 1984 in Moscow, while working at the Soviet Academy of Sciences.",
+      "tr": "Pajitnov, Tetris’i 1984’te Moskova’da, Sovyet Bilimler Akademisi’nde çalışırken yazdı."
+    }
+  },
+  {
+    "id": "pacman",
+    "category": "games",
+    "question": {
+      "en": "In which year did Pac-Man first reach arcades?",
+      "tr": "Pac-Man ilk kez hangi yıl atari salonlarına çıktı?"
+    },
+    "options": [
+      {
+        "en": "1980"
+      },
+      {
+        "en": "1978"
+      },
+      {
+        "en": "1983"
+      },
+      {
+        "en": "1986"
+      }
+    ],
+    "explanation": {
+      "en": "Namco released Pac-Man in Japan in 1980.",
+      "tr": "Namco’nun Pac-Man’i 1980’de Japonya’da piyasaya çıktı."
+    }
+  },
+  {
+    "id": "half-life",
+    "category": "games",
+    "question": {
+      "en": "Who is the silent protagonist of the Half-Life series?",
+      "tr": "Half-Life serisinin sessiz kahramanı kimdir?"
+    },
+    "options": [
+      {
+        "en": "Gordon Freeman"
+      },
+      {
+        "en": "Alyx Vance"
+      },
+      {
+        "en": "Adrian Shephard"
+      },
+      {
+        "en": "Barney Calhoun"
+      }
+    ],
+    "explanation": {
+      "en": "Gordon Freeman is a theoretical physicist at Black Mesa who never says a word.",
+      "tr": "Gordon Freeman, Black Mesa’da çalışan bir teorik fizikçidir ve oyun boyunca tek kelime etmez."
+    }
+  },
+  {
+    "id": "stardew",
+    "category": "games",
+    "question": {
+      "en": "Who developed Stardew Valley almost entirely alone?",
+      "tr": "Stardew Valley’i neredeyse tek başına geliştiren kişi kim?"
+    },
+    "options": [
+      {
+        "en": "Eric Barone"
+      },
+      {
+        "en": "Toby Fox"
+      },
+      {
+        "en": "Lucas Pope"
+      },
+      {
+        "en": "Jonathan Blow"
+      }
+    ],
+    "explanation": {
+      "en": "Eric Barone built the game over several years as ConcernedApe.",
+      "tr": "Eric Barone, ConcernedApe adıyla oyunu yıllarca tek başına geliştirdi."
+    }
+  },
+  {
+    "id": "undertale",
+    "category": "games",
+    "question": {
+      "en": "Who created Undertale?",
+      "tr": "Undertale’in yaratıcısı kimdir?"
+    },
+    "options": [
+      {
+        "en": "Toby Fox"
+      },
+      {
+        "en": "Eric Barone"
+      },
+      {
+        "en": "Edmund McMillen"
+      },
+      {
+        "en": "Derek Yu"
+      }
+    ],
+    "explanation": {
+      "en": "Toby Fox designed the game and composed its soundtrack.",
+      "tr": "Toby Fox oyunun hem tasarımcısı hem de müziklerinin bestecisidir."
+    }
+  },
+  {
+    "id": "hollow-knight",
+    "category": "games",
+    "question": {
+      "en": "Which studio made Hollow Knight?",
+      "tr": "Hollow Knight’ı hangi stüdyo geliştirdi?"
+    },
+    "options": [
+      {
+        "en": "Team Cherry"
+      },
+      {
+        "en": "Moon Studios"
+      },
+      {
+        "en": "Supergiant Games"
+      },
+      {
+        "en": "Motion Twin"
+      }
+    ],
+    "explanation": {
+      "en": "Team Cherry is a small studio from Adelaide, Australia.",
+      "tr": "Team Cherry, Avustralya’nın Adelaide şehrinde kurulmuş küçük bir stüdyodur."
+    }
+  },
+  {
+    "id": "disco",
+    "category": "games",
+    "question": {
+      "en": "Which studio developed Disco Elysium?",
+      "tr": "Disco Elysium’u hangi stüdyo geliştirdi?"
+    },
+    "options": [
+      {
+        "en": "ZA/UM"
+      },
+      {
+        "en": "Obsidian"
+      },
+      {
+        "en": "inXile"
+      },
+      {
+        "en": "Larian Studios"
+      }
+    ],
+    "explanation": {
+      "en": "ZA/UM is an Estonian studio; the game came out in 2019.",
+      "tr": "ZA/UM, Estonya kökenli bir stüdyodur; oyun 2019’da çıktı."
+    }
+  },
+  {
+    "id": "dark-souls",
+    "category": "games",
+    "question": {
+      "en": "Who directed the original Dark Souls?",
+      "tr": "İlk Dark Souls oyununu kim yönetti?"
+    },
+    "options": [
+      {
+        "en": "Hidetaka Miyazaki"
+      },
+      {
+        "en": "Hideo Kojima"
+      },
+      {
+        "en": "Shinji Mikami"
+      },
+      {
+        "en": "Yoko Taro"
+      }
+    ],
+    "explanation": {
+      "en": "Miyazaki directed Dark Souls at FromSoftware, and later Bloodborne and Elden Ring.",
+      "tr": "Miyazaki, FromSoftware’de Dark Souls’u, ardından Bloodborne ve Elden Ring’i yönetti."
+    }
+  },
+  {
+    "id": "doom",
+    "category": "games",
+    "question": {
+      "en": "Which company made the 1993 Doom?",
+      "tr": "1993 yapımı Doom’u hangi şirket geliştirdi?"
+    },
+    "options": [
+      {
+        "en": "id Software"
+      },
+      {
+        "en": "Epic Games"
+      },
+      {
+        "en": "3D Realms"
+      },
+      {
+        "en": "Valve"
+      }
+    ],
+    "explanation": {
+      "en": "Doom was id Software’s big follow-up to Wolfenstein 3D.",
+      "tr": "Doom, id Software’in Wolfenstein 3D’den sonraki büyük çıkışıdır."
+    }
+  },
+  {
+    "id": "celeste",
+    "category": "games",
+    "question": {
+      "en": "What is the name of the climber in Celeste?",
+      "tr": "Celeste’te dağa tırmanan karakterin adı nedir?"
+    },
+    "options": [
+      {
+        "en": "Madeline"
+      },
+      {
+        "en": "Theo"
+      },
+      {
+        "en": "Granny"
+      },
+      {
+        "en": "Ava"
+      }
+    ],
+    "explanation": {
+      "en": "Madeline faces her own anxiety while climbing Celeste Mountain.",
+      "tr": "Madeline, Celeste Dağı’na tırmanırken kendi kaygısıyla yüzleşir."
+    }
+  },
+  {
+    "id": "portal",
+    "category": "games",
+    "question": {
+      "en": "What is the AI that runs the tests in Portal called?",
+      "tr": "Portal’da oyuncuyu testlerden geçiren yapay zekânın adı nedir?"
+    },
+    "options": [
+      {
+        "en": "GLaDOS"
+      },
+      {
+        "en": "SHODAN"
+      },
+      {
+        "en": "HAL 9000"
+      },
+      {
+        "en": "Cortana"
+      }
+    ],
+    "explanation": {
+      "en": "GLaDOS runs the Aperture Science Enrichment Center.",
+      "tr": "GLaDOS, Aperture Science tesisini yöneten yapay zekâdır."
+    }
+  },
+  {
+    "id": "snake",
+    "category": "voice",
+    "question": {
+      "en": "Who voiced Solid Snake in English in Metal Gear Solid?",
+      "tr": "Metal Gear Solid’de Solid Snake’i İngilizce seslendiren isim kim?"
+    },
+    "options": [
+      {
+        "en": "David Hayter"
+      },
+      {
+        "en": "Kiefer Sutherland"
+      },
+      {
+        "en": "Troy Baker"
+      },
+      {
+        "en": "Nolan North"
+      }
+    ],
+    "explanation": {
+      "en": "David Hayter voiced Snake from the first Metal Gear Solid through MGS4.",
+      "tr": "David Hayter, Snake’i ilk Metal Gear Solid’den MGS4’e kadar seslendirdi."
+    }
+  },
+  {
+    "id": "arthur",
+    "category": "voice",
+    "question": {
+      "en": "Who played Arthur Morgan in Red Dead Redemption 2?",
+      "tr": "Red Dead Redemption 2’de Arthur Morgan’a kim hayat verdi?"
+    },
+    "options": [
+      {
+        "en": "Roger Clark"
+      },
+      {
+        "en": "Rob Wiethoff"
+      },
+      {
+        "en": "Benjamin Byron Davis"
+      },
+      {
+        "en": "Troy Baker"
+      }
+    ],
+    "explanation": {
+      "en": "Roger Clark provided both Arthur’s voice and his motion capture performance.",
+      "tr": "Roger Clark, Arthur’un hem sesini hem de hareket yakalama performansını üstlendi."
+    }
+  },
+  {
+    "id": "joel",
+    "category": "voice",
+    "question": {
+      "en": "Who voiced Joel in The Last of Us?",
+      "tr": "The Last of Us oyununda Joel’i kim seslendirdi?"
+    },
+    "options": [
+      {
+        "en": "Troy Baker"
+      },
+      {
+        "en": "Nolan North"
+      },
+      {
+        "en": "Roger Clark"
+      },
+      {
+        "en": "Doug Cockle"
+      }
+    ],
+    "explanation": {
+      "en": "Troy Baker played Joel; Ashley Johnson played Ellie.",
+      "tr": "Troy Baker, Joel’in sesini ve hareket yakalamasını üstlendi; Ellie’yi Ashley Johnson oynadı."
+    }
+  },
+  {
+    "id": "kratos",
+    "category": "voice",
+    "question": {
+      "en": "Who voiced Kratos in God of War (2018)?",
+      "tr": "God of War (2018) oyununda Kratos’u kim seslendirdi?"
+    },
+    "options": [
+      {
+        "en": "Christopher Judge"
+      },
+      {
+        "en": "T.C. Carson"
+      },
+      {
+        "en": "Ray Chase"
+      },
+      {
+        "en": "Sunny Suljic"
+      }
+    ],
+    "explanation": {
+      "en": "Christopher Judge took over in 2018; T.C. Carson voiced Kratos in the earlier games.",
+      "tr": "Christopher Judge, 2018’den itibaren Kratos’un sesi oldu; önceki oyunlarda T.C. Carson seslendiriyordu."
+    }
+  },
+  {
+    "id": "geralt",
+    "category": "voice",
+    "question": {
+      "en": "Whose voice is Geralt’s in the English version of The Witcher 3?",
+      "tr": "The Witcher 3’te Geralt’ın İngilizce sesi kime ait?"
+    },
+    "options": [
+      {
+        "en": "Doug Cockle"
+      },
+      {
+        "en": "Henry Cavill"
+      },
+      {
+        "en": "Troy Baker"
+      },
+      {
+        "en": "Mark Meer"
+      }
+    ],
+    "explanation": {
+      "en": "Doug Cockle voices Geralt in the games; Henry Cavill played him in the TV series.",
+      "tr": "Doug Cockle, oyun serisinde Geralt’ın İngilizce sesidir; Henry Cavill dizi uyarlamasında oynadı."
+    }
+  },
+  {
+    "id": "glados-voice",
+    "category": "voice",
+    "question": {
+      "en": "Who voiced GLaDOS in the Portal series?",
+      "tr": "Portal serisinde GLaDOS’u kim seslendirdi?"
+    },
+    "options": [
+      {
+        "en": "Ellen McLain"
+      },
+      {
+        "en": "Jennifer Hale"
+      },
+      {
+        "en": "Tara Strong"
+      },
+      {
+        "en": "Laura Bailey"
+      }
+    ],
+    "explanation": {
+      "en": "Ellen McLain is also the announcer voice in Team Fortress 2.",
+      "tr": "Ellen McLain, GLaDOS’un yanında Team Fortress 2’deki duyuru sesini de seslendirdi."
+    }
+  },
+  {
+    "id": "shepard",
+    "category": "voice",
+    "question": {
+      "en": "Who voiced the female Commander Shepard in Mass Effect?",
+      "tr": "Mass Effect’te kadın Komutan Shepard’ın sesi kime ait?"
+    },
+    "options": [
+      {
+        "en": "Jennifer Hale"
+      },
+      {
+        "en": "Ashley Johnson"
+      },
+      {
+        "en": "Ali Hillis"
+      },
+      {
+        "en": "Laura Bailey"
+      }
+    ],
+    "explanation": {
+      "en": "Jennifer Hale voiced female Shepard; Mark Meer voiced male Shepard.",
+      "tr": "Jennifer Hale kadın Shepard’ı, Mark Meer ise erkek Shepard’ı seslendirdi."
+    }
+  },
+  {
+    "id": "johnny",
+    "category": "voice",
+    "question": {
+      "en": "Which actor played Johnny Silverhand in Cyberpunk 2077?",
+      "tr": "Cyberpunk 2077’de Johnny Silverhand’i hangi oyuncu canlandırdı?"
+    },
+    "options": [
+      {
+        "en": "Keanu Reeves"
+      },
+      {
+        "en": "Norman Reedus"
+      },
+      {
+        "en": "Mads Mikkelsen"
+      },
+      {
+        "en": "Idris Elba"
+      }
+    ],
+    "explanation": {
+      "en": "Keanu Reeves gave Johnny both his voice and his likeness.",
+      "tr": "Keanu Reeves, Johnny’nin hem sesini hem de görünüşünü verdi."
+    }
+  },
+  {
+    "id": "sam-bridges",
+    "category": "voice",
+    "question": {
+      "en": "Who played Sam Porter Bridges in Death Stranding?",
+      "tr": "Death Stranding’de Sam Porter Bridges’i kim canlandırdı?"
+    },
+    "options": [
+      {
+        "en": "Norman Reedus"
+      },
+      {
+        "en": "Mads Mikkelsen"
+      },
+      {
+        "en": "Troy Baker"
+      },
+      {
+        "en": "Keanu Reeves"
+      }
+    ],
+    "explanation": {
+      "en": "Norman Reedus led Kojima Productions’ first game.",
+      "tr": "Norman Reedus, Kojima Productions’ın ilk oyununda başrolü üstlendi."
+    }
+  },
+  {
+    "id": "adr",
+    "category": "voice",
+    "question": {
+      "en": "In film and TV dubbing, what does ADR stand for?",
+      "tr": "Film ve dizi dublajında sıkça geçen ADR kısaltması neyi ifade eder?"
+    },
+    "options": [
+      {
+        "en": "Automated Dialogue Replacement"
+      },
+      {
+        "en": "Audio Delay Reduction"
+      },
+      {
+        "en": "Advanced Dubbing Routine"
+      },
+      {
+        "en": "Analog Digital Recording"
+      }
+    ],
+    "explanation": {
+      "en": "ADR means re-recording dialogue in the studio in sync with the picture.",
+      "tr": "ADR, diyaloğun stüdyoda görüntüye senkron olarak yeniden kaydedilmesidir."
+    }
+  },
+  {
+    "id": "walla",
+    "category": "voice",
+    "question": {
+      "en": "In dubbing, what is \"walla\"?",
+      "tr": "Dublajda 'walla' terimi neyi anlatır?"
+    },
+    "options": [
+      {
+        "en": "Background crowd murmur",
+        "tr": "Arka plandaki kalabalık uğultusunu"
+      },
+      {
+        "en": "The lead’s first line",
+        "tr": "Ana karakterin ilk repliğini"
+      },
+      {
+        "en": "A vocal warm-up before recording",
+        "tr": "Kayıttan önceki ses ısınmasını"
+      },
+      {
+        "en": "Cleaning up mouth clicks",
+        "tr": "Ağız şapırtılarının temizlenmesini"
+      }
+    ],
+    "explanation": {
+      "en": "Walla is the unintelligible chatter of a crowd in a scene; it is recorded separately.",
+      "tr": "Walla, sahnedeki kalabalığın anlaşılmayan konuşma ve mırıltılarıdır; ayrıca kaydedilir."
+    }
+  },
+  {
+    "id": "phantom",
+    "category": "studio",
+    "question": {
+      "en": "What power do most condenser microphones need from the interface?",
+      "tr": "Kondenser mikrofonların çoğu ses kartından hangi beslemeyi ister?"
+    },
+    "options": [
+      {
+        "en": "+48V phantom power",
+        "tr": "+48V phantom besleme"
+      },
+      {
+        "en": "+12V USB power",
+        "tr": "+12V USB besleme"
+      },
+      {
+        "en": "A 9V battery",
+        "tr": "9V pil"
+      },
+      {
+        "en": "No power at all",
+        "tr": "Besleme istemez"
+      }
+    ],
+    "explanation": {
+      "en": "Phantom power travels over the XLR cable; interfaces usually switch it on with a \"48V\" button.",
+      "tr": "Phantom besleme XLR kablosu üzerinden gelir; ses kartında genelde \"48V\" düğmesiyle açılır."
+    }
+  },
+  {
+    "id": "pop-filter",
+    "category": "studio",
+    "question": {
+      "en": "What problem does a pop filter reduce?",
+      "tr": "Pop filtre hangi sorunu azaltmak için kullanılır?"
+    },
+    "options": [
+      {
+        "en": "The air blast of plosives like 'p' and 'b'",
+        "tr": "'P' ve 'B' gibi patlamalı seslerin hava darbesini"
+      },
+      {
+        "en": "Room echo",
+        "tr": "Odadaki yankıyı"
+      },
+      {
+        "en": "Electrical hum",
+        "tr": "Elektrik uğultusunu"
+      },
+      {
+        "en": "Cable interference",
+        "tr": "Kablodan gelen paraziti"
+      }
+    ],
+    "explanation": {
+      "en": "A pop filter breaks up the burst of air from plosive consonants before it hits the capsule.",
+      "tr": "Pop filtre, patlamalı ünsüzlerde çıkan hava akımını mikrofona ulaşmadan dağıtır."
+    }
+  },
+  {
+    "id": "cardioid",
+    "category": "studio",
+    "question": {
+      "en": "Where does a cardioid microphone pick up the most sound?",
+      "tr": "Kardioid yönelimli bir mikrofon sesi en çok nereden alır?"
+    },
+    "options": [
+      {
+        "en": "From the front",
+        "tr": "Önünden"
+      },
+      {
+        "en": "From the back",
+        "tr": "Arkasından"
+      },
+      {
+        "en": "From the sides",
+        "tr": "Yanlarından"
+      },
+      {
+        "en": "Equally from all directions",
+        "tr": "Her yönden eşit"
+      }
+    ],
+    "explanation": {
+      "en": "The cardioid pattern favors the front and largely rejects sound from behind.",
+      "tr": "Kardioid desen önden gelen sesi alır, arkadan geleni büyük ölçüde bastırır."
+    }
+  },
+  {
+    "id": "hearing",
+    "category": "studio",
+    "question": {
+      "en": "Roughly what frequency range can healthy human hearing cover?",
+      "tr": "Sağlıklı bir insan kulağının duyabildiği frekans aralığı yaklaşık olarak hangisidir?"
+    },
+    "options": [
+      {
+        "en": "20 Hz – 20 kHz"
+      },
+      {
+        "en": "50 Hz – 5 kHz"
+      },
+      {
+        "en": "5 Hz – 50 kHz"
+      },
+      {
+        "en": "100 Hz – 10 kHz"
+      }
+    ],
+    "explanation": {
+      "en": "The upper limit drops with age; many adults struggle above 16–17 kHz.",
+      "tr": "Üst sınır yaşla birlikte düşer; çoğu yetişkin 16–17 kHz’in üstünü duymakta zorlanır."
+    }
+  },
+  {
+    "id": "sample-rate",
+    "category": "studio",
+    "question": {
+      "en": "Which sample rate is standard for video and dubbing work?",
+      "tr": "Video ve dublaj işlerinde standart kabul edilen örnekleme hızı hangisidir?"
+    },
+    "options": [
+      {
+        "en": "48 kHz"
+      },
+      {
+        "en": "44.1 kHz",
+        "tr": "44,1 kHz"
+      },
+      {
+        "en": "22 kHz"
+      },
+      {
+        "en": "96 kHz"
+      }
+    ],
+    "explanation": {
+      "en": "44.1 kHz is the music CD standard; work that goes with picture uses 48 kHz.",
+      "tr": "44,1 kHz müzik CD’lerinin standardıdır; görüntüyle çalışan işlerde 48 kHz kullanılır."
+    }
+  }
+]

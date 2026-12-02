@@ -1,0 +1,128 @@
+/* Game marks, the course bookmark and the member's lists. */
+
+.marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 0;
+}
+
+.marks__btn {
+  min-height: 34px;
+  padding: 4px 10px;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.marks__btn:hover {
+  color: var(--ink);
+  border-color: var(--phosphor);
+}
+
+.marks__btn.is-on {
+  color: var(--phosphor-hi);
+  border-color: var(--phosphor);
+  background: rgba(111, 227, 232, 0.14);
+}
+
+.marks__btn.is-on.is-not_interested {
+  color: var(--signal-soft);
+  border-color: var(--signal-soft);
+  background: rgba(255, 61, 84, 0.12);
+}
+
+.marks__btn.is-on.is-played {
+  color: var(--ok);
+  border-color: var(--ok);
+  background: rgba(79, 209, 139, 0.12);
+}
+
+.marks--small .marks__btn {
+  min-height: 28px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+}
+
+.mylists__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+}
+
+.mylists__tab {
+  min-height: 40px;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-2);
+  font: inherit;
+  cursor: pointer;
+}
+
+.mylists__tab[aria-selected='true'] {
+  color: var(--phosphor-hi);
+  border-color: var(--phosphor);
+  background: rgba(111, 227, 232, 0.12);
+}
+
+.mylists__count {
+  margin-left: 6px;
+  color: var(--ink-3);
+  font-size: 0.8rem;
+}
+
+.mylists__list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mylists__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: rgba(11, 18, 32, 0.6);
+}
+
+.mylists__name {
+  flex: 1 1 200px;
+  min-width: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.mylists__meta {
+  color: var(--ink-3);
+  font-size: 0.85rem;
+}
+
+.mylists__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.mylists__fold {
+  margin-top: 18px;
+}
+
+.mylists__fold > summary {
+  cursor: pointer;
+  color: var(--ink-2);
+}
+
+.mylists__hint {
+  margin: 8px 0;
+  color: var(--ink-3);
+  font-size: 0.9rem;
+}

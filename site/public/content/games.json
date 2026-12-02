@@ -1,0 +1,510 @@
+[
+  {
+    "id": "hollow-knight",
+    "name": "Hollow Knight",
+    "year": 2017,
+    "genres": [
+      "Metroidvania",
+      "Action"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "explore",
+      "action"
+    ],
+    "difficulty": 3,
+    "session": "medium",
+    "players": "solo",
+    "why": {
+      "en": "A hand-drawn, dark and enormous underground kingdom. Every corner hides a secret, every boss is an exam.",
+      "tr": "El çizimi, karanlık ve devasa bir yeraltı krallığı. Her köşesi sır, her boss bir sınav."
+    },
+    "steamAppId": 367520
+  },
+  {
+    "id": "stardew-valley",
+    "name": "Stardew Valley",
+    "year": 2016,
+    "genres": [
+      "Simulation",
+      "Farming"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "moods": [
+      "chill",
+      "social"
+    ],
+    "difficulty": 1,
+    "session": "short",
+    "players": "both",
+    "why": {
+      "en": "Fields, fishing and small-town gossip. The calmest way to shake off a long day.",
+      "tr": "Tarla, balık, kasaba dedikodusu. Günün yorgunluğunu atmanın en sakin yolu."
+    },
+    "steamAppId": 413150
+  },
+  {
+    "id": "the-witcher-3-wild-hunt",
+    "name": "The Witcher 3: Wild Hunt",
+    "year": 2015,
+    "genres": [
+      "RPG",
+      "Open world"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "story",
+      "explore"
+    ],
+    "difficulty": 2,
+    "session": "long",
+    "players": "solo",
+    "why": {
+      "en": "Even the side quests are written as well as the main story. A textbook for dialogue and character work.",
+      "tr": "Yan görevleri bile ana hikâye kadar iyi yazılmış. Diyalog ve karakter işçiliği için bir ders kitabı."
+    },
+    "steamAppId": 292030
+  },
+  {
+    "id": "celeste",
+    "name": "Celeste",
+    "year": 2018,
+    "genres": [
+      "Platformer"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "action",
+      "story"
+    ],
+    "difficulty": 3,
+    "session": "short",
+    "players": "solo",
+    "why": {
+      "en": "Tough platforming and a story about facing anxiety. Every death takes a second, so it's hard to put down.",
+      "tr": "Zorlu platform bölümleri ve kaygıyla yüzleşen bir hikâye. Her ölüm bir saniye sürer, bırakmak zor."
+    },
+    "steamAppId": 504230
+  },
+  {
+    "id": "disco-elysium",
+    "name": "Disco Elysium",
+    "year": 2019,
+    "genres": [
+      "RPG",
+      "Detective"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "story",
+      "brain"
+    ],
+    "difficulty": 1,
+    "session": "medium",
+    "players": "solo",
+    "why": {
+      "en": "Almost no combat; all the conflict is in the dialogue. Don't miss it if you care about writing and character voices.",
+      "tr": "Dövüş neredeyse yok; bütün çatışma diyaloglarda. Yazıya ve karakter seslerine meraklıysan kaçırma."
+    },
+    "steamAppId": 632470
+  },
+  {
+    "id": "hades",
+    "name": "Hades",
+    "year": 2020,
+    "genres": [
+      "Roguelike",
+      "Action"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "action",
+      "story"
+    ],
+    "difficulty": 2,
+    "session": "short",
+    "players": "solo",
+    "why": {
+      "en": "Every death moves the story forward. Short runs, fluid combat and a fully voiced cast of gods.",
+      "tr": "Her ölüm hikâyeyi ilerletir. Kısa koşular, akıcı dövüş ve baştan sona seslendirilmiş bir tanrılar kadrosu."
+    },
+    "steamAppId": 1145360
+  },
+  {
+    "id": "it-takes-two",
+    "name": "It Takes Two",
+    "year": 2021,
+    "genres": [
+      "Adventure",
+      "Co-op"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "social",
+      "action"
+    ],
+    "difficulty": 1,
+    "session": "medium",
+    "players": "group",
+    "why": {
+      "en": "Two players only, and every level brings a new mechanic. Made for couch co-op.",
+      "tr": "Yalnızca iki kişiyle oynanır ve her bölüm yeni bir mekanik getirir. Kanepe ortaklığı için biçilmiş kaftan."
+    },
+    "steamAppId": 1426210
+  },
+  {
+    "id": "red-dead-redemption-2",
+    "name": "Red Dead Redemption 2",
+    "year": 2018,
+    "genres": [
+      "Action-adventure",
+      "Open world"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "moods": [
+      "story",
+      "explore"
+    ],
+    "difficulty": 2,
+    "session": "long",
+    "players": "solo",
+    "why": {
+      "en": "A slow, heavy and deep western. Arthur Morgan's story is built for long nights.",
+      "tr": "Yavaş, ağır ve derin bir western. Arthur Morgan'ın hikâyesi uzun gecelere göre."
+    },
+    "steamAppId": 1174180
+  },
+  {
+    "id": "portal-2",
+    "name": "Portal 2",
+    "year": 2011,
+    "genres": [
+      "Puzzle"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "brain",
+      "social"
+    ],
+    "difficulty": 2,
+    "session": "medium",
+    "players": "both",
+    "why": {
+      "en": "Puzzles and dark humor. In co-op, you and a friend solve the same room with two portal guns.",
+      "tr": "Bulmaca ve kara mizah. Ortak modunda arkadaşınla aynı odayı iki portal tabancasıyla çözersiniz."
+    },
+    "steamAppId": 620
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "year": 2011,
+    "genres": [
+      "Sandbox",
+      "Survival"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "moods": [
+      "chill",
+      "explore",
+      "social"
+    ],
+    "difficulty": 1,
+    "session": "medium",
+    "players": "both",
+    "why": {
+      "en": "No rules, no limits. Alone or in a crowd, for five minutes or five hours.",
+      "tr": "Kural yok, sınır yok. Yalnız da kalabalık da olur; beş dakika da sürer, beş saat de."
+    }
+  },
+  {
+    "id": "resident-evil-4",
+    "name": "Resident Evil 4",
+    "year": 2023,
+    "genres": [
+      "Horror",
+      "Action"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "moods": [
+      "horror",
+      "action"
+    ],
+    "difficulty": 2,
+    "session": "medium",
+    "players": "solo",
+    "why": {
+      "en": "The balance of tension and action is just right. A good door into horror games.",
+      "tr": "Gerilimle aksiyonun dengesi yerinde. Korku oyunlarına girmek isteyenler için iyi bir kapı."
+    },
+    "steamAppId": 2050650
+  },
+  {
+    "id": "among-us",
+    "name": "Among Us",
+    "year": 2018,
+    "genres": [
+      "Social deduction"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "moods": [
+      "social"
+    ],
+    "difficulty": 1,
+    "session": "short",
+    "players": "group",
+    "why": {
+      "en": "A round takes ten minutes and turns your group of friends into detectives.",
+      "tr": "Bir oyun on dakika sürer ve arkadaş grubunu bir anda dedektife çevirir."
+    },
+    "steamAppId": 945360
+  },
+  {
+    "id": "sid-meier-s-civilization-vi",
+    "name": "Sid Meier's Civilization VI",
+    "year": 2016,
+    "genres": [
+      "Strategy",
+      "Turn-based"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "moods": [
+      "brain"
+    ],
+    "difficulty": 2,
+    "session": "long",
+    "players": "both",
+    "why": {
+      "en": "Say \"one more turn\" and suddenly it's morning. A classic for strategy fans.",
+      "tr": "\"Bir tur daha\" dediğin anda sabah olur. Strateji sevenler için klasik."
+    },
+    "steamAppId": 289070
+  },
+  {
+    "id": "outer-wilds",
+    "name": "Outer Wilds",
+    "year": 2019,
+    "genres": [
+      "Exploration",
+      "Puzzle"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "explore",
+      "brain"
+    ],
+    "difficulty": 2,
+    "session": "short",
+    "players": "solo",
+    "why": {
+      "en": "The less you know going in, the better. A tiny solar system you explore in 22-minute loops.",
+      "tr": "Ne kadar az bilerek başlarsan o kadar iyi. Yirmi iki dakikalık döngülerle keşfedilen küçük bir güneş sistemi."
+    },
+    "steamAppId": 753640
+  },
+  {
+    "id": "phoenix-wright-ace-attorney-trilogy",
+    "name": "Phoenix Wright: Ace Attorney Trilogy",
+    "year": 2019,
+    "genres": [
+      "Visual novel",
+      "Puzzle"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "moods": [
+      "story",
+      "brain"
+    ],
+    "difficulty": 1,
+    "session": "medium",
+    "players": "solo",
+    "why": {
+      "en": "A visual novel set in the courtroom. Catch the witness in a contradiction and shout your objection.",
+      "tr": "Mahkeme salonunda geçen bir görsel roman. Tanıkların çelişkisini yakala, itirazını bas."
+    },
+    "steamAppId": 787480
+  },
+  {
+    "id": "elden-ring",
+    "name": "Elden Ring",
+    "year": 2022,
+    "genres": [
+      "Action RPG",
+      "Open world"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "moods": [
+      "action",
+      "explore"
+    ],
+    "difficulty": 3,
+    "session": "long",
+    "players": "both",
+    "why": {
+      "en": "A vast, merciless and rewarding open world. Not for anyone who hates being pushed.",
+      "tr": "Geniş, acımasız ve ödüllendirici bir açık dünya. Zorlanmayı sevmeyene göre değil."
+    },
+    "steamAppId": 1245620
+  },
+  {
+    "id": "rocket-league",
+    "name": "Rocket League",
+    "year": 2015,
+    "genres": [
+      "Sports",
+      "Racing"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "moods": [
+      "action",
+      "social"
+    ],
+    "difficulty": 2,
+    "session": "short",
+    "players": "both",
+    "why": {
+      "en": "Football with rocket cars. Five-minute matches, endless rematches.",
+      "tr": "Arabalarla futbol. Beş dakikalık maçlar, bitmeyen rövanşlar."
+    },
+    "steamAppId": 252950
+  },
+  {
+    "id": "phasmophobia",
+    "name": "Phasmophobia",
+    "year": 2020,
+    "genres": [
+      "Horror",
+      "Co-op"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "moods": [
+      "horror",
+      "social"
+    ],
+    "difficulty": 2,
+    "session": "short",
+    "players": "both",
+    "why": {
+      "en": "Ghost hunting with friends. Watch what you say into the mic; the ghost is listening too.",
+      "tr": "Arkadaşlarla hayalet avı. Mikrofona ne söylediğine dikkat et; hayalet de dinliyor."
+    },
+    "steamAppId": 739630
+  },
+  {
+    "id": "baldur-s-gate-3",
+    "name": "Baldur's Gate 3",
+    "year": 2023,
+    "genres": [
+      "RPG",
+      "Turn-based"
+    ],
+    "platforms": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "moods": [
+      "story",
+      "brain"
+    ],
+    "difficulty": 2,
+    "session": "long",
+    "players": "both",
+    "why": {
+      "en": "Hundreds of hours of choices and consequences. The voice cast is one of its strongest parts.",
+      "tr": "Yüzlerce saatlik seçim ve sonuç. Seslendirme kadrosu oyunun en güçlü yanlarından."
+    },
+    "steamAppId": 1086940
+  }
+]

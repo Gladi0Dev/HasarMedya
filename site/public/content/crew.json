@@ -1,0 +1,43 @@
+[
+  {
+    "id": "crew-1",
+    "name": "Crew member",
+    "role": {
+      "en": "Voice actor",
+      "tr": "Seslendirme sanatçısı"
+    },
+    "voice": {
+      "en": "Baritone",
+      "tr": "Bariton"
+    },
+    "fields": {
+      "en": "Villains, Anime leads",
+      "tr": "Kötü karakterler, Anime başrolleri"
+    },
+    "background": "booth"
+  },
+  {
+    "id": "crew-2",
+    "name": "Crew member",
+    "role": {
+      "en": "Dubbing director",
+      "tr": "Dublaj yönetmeni"
+    },
+    "fields": {
+      "en": "Casting, Lip sync, Game localization",
+      "tr": "Kast, Senkron, Oyun lokalizasyonu"
+    }
+  },
+  {
+    "id": "crew-3",
+    "name": "Crew member",
+    "role": {
+      "en": "Sound engineer",
+      "tr": "Ses mühendisi"
+    },
+    "fields": {
+      "en": "Recording, Mixing, Podcast production",
+      "tr": "Kayıt, Miks, Podcast prodüksiyonu"
+    }
+  }
+]

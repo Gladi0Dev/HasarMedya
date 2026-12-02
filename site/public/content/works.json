@@ -1,0 +1,90 @@
+[
+  {
+    "id": "example-anime-dub",
+    "title": {
+      "en": "Example: anime short, Turkish dub",
+      "tr": "Örnek: anime kısa filmi, Türkçe dublaj"
+    },
+    "category": "dubbing",
+    "credit": {
+      "en": "Casting, direction and four voices",
+      "tr": "Kast, yönetmenlik ve dört ses"
+    },
+    "description": {
+      "en": "Replace this with a real project from the admin panel (Our work tab).",
+      "tr": "Bunu admin panelinden (İşlerimiz sekmesi) gerçek bir projeyle değiştir."
+    },
+    "year": 2026,
+    "featured": true
+  },
+  {
+    "id": "example-villain-monologue",
+    "title": {
+      "en": "Example: villain monologue fan dub",
+      "tr": "Örnek: kötü karakter monoloğu, fan dublaj"
+    },
+    "category": "dubbing",
+    "credit": {
+      "en": "Voice, edit and mix",
+      "tr": "Ses, kurgu ve miks"
+    },
+    "year": 2025
+  },
+  {
+    "id": "example-indie-detective",
+    "title": {
+      "en": "Example: indie detective game",
+      "tr": "Örnek: indie dedektif oyunu"
+    },
+    "category": "games",
+    "credit": {
+      "en": "Character voices",
+      "tr": "Karakter sesleri"
+    },
+    "description": {
+      "en": "A volunteer indie project. Add the store or itch.io link from the admin panel.",
+      "tr": "Gönüllü bir indie proje. Mağaza ya da itch.io bağlantısını admin panelinden ekle."
+    },
+    "year": 2026,
+    "featured": true
+  },
+  {
+    "id": "example-trailer",
+    "title": {
+      "en": "Example: game trailer narration",
+      "tr": "Örnek: oyun fragmanı anlatımı"
+    },
+    "category": "games",
+    "credit": {
+      "en": "Narration",
+      "tr": "Anlatım"
+    },
+    "year": 2025
+  },
+  {
+    "id": "example-visual-novel",
+    "title": {
+      "en": "Example: visual novel localization",
+      "tr": "Örnek: görsel roman lokalizasyonu"
+    },
+    "category": "localization",
+    "credit": {
+      "en": "English to Turkish translation and QA",
+      "tr": "İngilizceden Türkçeye çeviri ve test"
+    },
+    "year": 2026
+  },
+  {
+    "id": "example-podcast",
+    "title": {
+      "en": "Example: podcast pilot",
+      "tr": "Örnek: podcast pilot bölümü"
+    },
+    "category": "audio",
+    "credit": {
+      "en": "Recording, editing and mix",
+      "tr": "Kayıt, kurgu ve miks"
+    },
+    "year": 2025
+  }
+]

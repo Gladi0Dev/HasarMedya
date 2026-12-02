@@ -1,0 +1,30 @@
+{
+  "name": "E.V.A",
+  "greeting": {
+    "en": "Hi, I'm E.V.A, the station's assistant. Ask me about our services, the crew, games or the forum.",
+    "tr": "Merhaba, ben E.V.A, istasyonun asistanıyım. Hizmetlerimizi, ekibi, oyunları ya da forumu sorabilirsin."
+  },
+  "fallback": {
+    "en": "I don't have an answer for that yet. You can write to the crew and a person will get back to you.",
+    "tr": "Bunun cevabı bende henüz yok. Ekibe yazabilirsin, bir insan sana dönüş yapar."
+  },
+  "voice": {
+    "enabled": true,
+    "pitch": 1.15,
+    "rate": 1,
+    "voices": {
+      "en": "Microsoft Zira - English (United States)"
+    }
+  },
+  "model": {
+    "enabled": true,
+    "id": "onnx-community/Qwen2.5-0.5B-Instruct"
+  },
+  "remote": {
+    "enabled": true
+  },
+  "semantic": {
+    "enabled": true,
+    "id": "Xenova/multilingual-e5-small"
+  }
+}

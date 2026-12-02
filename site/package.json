@@ -1,0 +1,53 @@
+{
+  "name": "hasar-academy",
+  "private": true,
+  "license": "UNLICENSED",
+  "version": "0.6.0",
+  "type": "module",
+  "description": "Hasar Academy: a dubbing crew's signature site, craft forum, game wizard and trivia.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "games": "node scripts/import-games.mjs"
+  },
+  "dependencies": {
+    "@arwes/animated": "file:vendor/kael/arwes-animated-1.0.0-next.25020502.tgz",
+    "@arwes/animator": "file:vendor/kael/arwes-animator-1.0.0-next.25020502.tgz",
+    "@arwes/bgs": "file:vendor/kael/arwes-bgs-1.0.0-next.25020502.tgz",
+    "@arwes/bleeps": "file:vendor/kael/arwes-bleeps-1.0.0-next.25020502.tgz",
+    "@arwes/effects": "file:vendor/kael/arwes-effects-1.0.0-next.25020502.tgz",
+    "@arwes/frames": "file:vendor/kael/arwes-frames-1.0.0-next.25020502.tgz",
+    "@arwes/react": "file:vendor/kael/arwes-react-1.0.0-next.25020502.tgz",
+    "@arwes/react-animated": "file:vendor/kael/arwes-react-animated-1.0.0-next.25020502.tgz",
+    "@arwes/react-animator": "file:vendor/kael/arwes-react-animator-1.0.0-next.25020502.tgz",
+    "@arwes/react-bgs": "file:vendor/kael/arwes-react-bgs-1.0.0-next.25020502.tgz",
+    "@arwes/react-bleeps": "file:vendor/kael/arwes-react-bleeps-1.0.0-next.25020502.tgz",
+    "@arwes/react-core": "file:vendor/kael/arwes-react-core-1.0.0-next.25020502.tgz",
+    "@arwes/react-effects": "file:vendor/kael/arwes-react-effects-1.0.0-next.25020502.tgz",
+    "@arwes/react-frames": "file:vendor/kael/arwes-react-frames-1.0.0-next.25020502.tgz",
+    "@arwes/react-text": "file:vendor/kael/arwes-react-text-1.0.0-next.25020502.tgz",
+    "@arwes/react-tools": "file:vendor/kael/arwes-react-tools-1.0.0-next.25020502.tgz",
+    "@arwes/styles": "file:vendor/kael/arwes-styles-1.0.0-next.25020502.tgz",
+    "@arwes/text": "file:vendor/kael/arwes-text-1.0.0-next.25020502.tgz",
+    "@arwes/theme": "file:vendor/kael/arwes-theme-1.0.0-next.25020502.tgz",
+    "@arwes/tools": "file:vendor/kael/arwes-tools-1.0.0-next.25020502.tgz",
+    "@supabase/supabase-js": "^2.117.0",
+    "arwes": "file:vendor/kael/arwes-1.0.0-next.25020502.tgz",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

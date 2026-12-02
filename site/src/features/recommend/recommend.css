@@ -1,0 +1,91 @@
+/* The "For you" cards: next lesson, courses, games. */
+
+.rec {
+  display: grid;
+  gap: 18px;
+}
+
+.rec__title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--ink);
+}
+
+.rec__list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rec__item {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  background: rgba(11, 18, 32, 0.6);
+}
+
+.rec__name {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.rec__meta {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 0.85rem;
+}
+
+.rec__why {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.rec__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.rec__note {
+  margin: 10px 0 0;
+  color: var(--ink-3);
+  font-size: 0.9rem;
+}
+
+.eva__game {
+  margin-top: 8px;
+}
+
+.eva__game > span {
+  display: block;
+  color: var(--ink-2);
+  font-size: 0.85rem;
+}
+
+.eva__profile {
+  margin: 0;
+  padding: 8px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 0.78rem;
+}
+
+.eva__profile label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.eva__profile p {
+  margin: 4px 0 0;
+}

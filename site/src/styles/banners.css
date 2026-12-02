@@ -1,0 +1,194 @@
+/* Background pictures: crew cards, the crew panel's identity card and the
+   course header. The picture comes in through --banner (see config/banners.ts)
+   and sits under a dark gradient so text stays readable. */
+
+.has-banner {
+  position: relative;
+  isolation: isolate;
+}
+
+.has-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(180deg, rgba(5, 8, 15, 0.45) 0%, rgba(5, 8, 15, 0.88) 100%), var(--banner);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Panels draw their own frame; keep the picture inside it and above the frame's fill. */
+.panel.has-banner::before {
+  inset: 2px;
+  z-index: 1;
+}
+
+.panel.has-banner > .panel__body {
+  z-index: 2;
+}
+
+/* Lighter picture for the crew card and the identity card. The text sits top-left, so the
+   left side stays darker while the right side opens up. The preset pictures are dark to begin
+   with; a bright uploaded picture gets less contrast here than under the default gradient. The bottom stays dark for the revealed details. */
+.bay--crew.has-banner::before,
+.identity--banner::before {
+  background-image:
+    linear-gradient(180deg, rgba(5, 8, 15, 0) 0%, rgba(5, 8, 15, 0) 50%, rgba(5, 8, 15, 0.78) 100%),
+    linear-gradient(90deg, rgba(5, 8, 15, 0.66) 0%, rgba(5, 8, 15, 0.56) 55%, rgba(5, 8, 15, 0.1) 100%),
+    var(--banner);
+}
+
+/* Crew panel: identity card */
+.identity--banner {
+  padding: 16px;
+  border: 1px solid var(--line);
+}
+
+/* Course page header */
+.course-head {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.course-head--banner {
+  margin: 0 0 24px;
+  padding: 24px 20px;
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .course-head--banner {
+    padding: 36px 32px;
+  }
+}
+
+/* Picker (crew panel and admin) */
+.banner-picker {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.banner-picker__title {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.banner-picker__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  gap: 8px;
+}
+
+.banner-opt {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 4px;
+  background: rgba(11, 18, 32, 0.7);
+  border: 1px solid rgba(111, 227, 232, 0.25);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.banner-opt:hover:not(:disabled) {
+  border-color: rgba(111, 227, 232, 0.55);
+  color: var(--ink);
+}
+
+/* Focus is a dashed light ring outside the frame; selection is a solid frame with a corner mark. */
+.banner-opt:focus-visible {
+  outline: 2px dashed var(--ink);
+  outline-offset: 3px;
+}
+
+.banner-opt:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.banner-opt[aria-checked='true'] {
+  border-color: var(--signal);
+  box-shadow: inset 0 0 0 1px var(--signal);
+  background: rgba(255, 61, 84, 0.14);
+  color: var(--ink);
+}
+
+.banner-opt[aria-checked='true'] .banner-opt__name {
+  font-weight: 600;
+}
+
+/* Corner mark on the selected option. */
+.banner-opt[aria-checked='true']::after {
+  content: '\2713';
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  background: var(--signal);
+  color: var(--void);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.banner-opt__thumb {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background-color: var(--hull-2);
+  background-size: cover;
+  background-position: center;
+}
+
+/* "None" is a slim text button on its own row, last in the group. */
+.banner-opt--none {
+  grid-column: 1 / -1;
+  padding: 6px 10px;
+  background: transparent;
+  text-align: left;
+}
+
+.banner-opt--none .banner-opt__thumb {
+  display: none;
+}
+
+.banner-opt--none[aria-checked='true'] {
+  background: rgba(255, 61, 84, 0.14);
+}
+
+.banner-opt--none[aria-checked='true']::after {
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+}
+
+.banner-opt__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.banner-field {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.banner-field .banner-picker__grid {
+  margin-bottom: 10px;
+}

@@ -1,0 +1,306 @@
+/* Profile page (#/profile) and the pieces of the status bar and crew panel that lead to it. */
+
+/* The compact level badge in the status bar is a link to the profile. */
+.level-badge--link {
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+.level-badge--link:hover,
+.level-badge--link:focus-visible {
+  border-color: var(--line-strong);
+  background: rgba(111, 227, 232, 0.1);
+  color: var(--phosphor-hi);
+}
+
+.crew-profile-link {
+  margin-top: 8px;
+}
+
+/* ---------- Page ---------- */
+
+.profile {
+  padding-bottom: 72px;
+  overflow-wrap: anywhere;
+}
+
+.profile > * + * {
+  margin-top: 24px;
+}
+
+.profile-head > .panel__body,
+.profile-card > .panel__body {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  padding: 18px 16px;
+}
+
+.profile-head__who {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.profile-head__text {
+  min-width: 0;
+}
+
+.profile-head__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.profile-head__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin: 0;
+}
+
+.profile-head__actions > .crew-section__note {
+  margin: 0;
+  flex: 1 1 14rem;
+}
+
+.profile-grid {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-main,
+.profile-side {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+
+@media (min-width: 900px) {
+  .profile-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+}
+
+.profile-card__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.profile-count {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.quest-bar {
+  height: 6px;
+  overflow: hidden;
+  background: var(--line);
+}
+
+.quest-bar > span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--ok);
+  transform-origin: left center;
+  transition: transform 0.6s var(--ease-out);
+}
+
+/* ---------- Today's tasks ---------- */
+
+.quest-list,
+.how-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quest {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.quest__mark {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  border: 1px solid var(--line-strong);
+  color: var(--ok);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.quest.is-done .quest__mark {
+  border-color: var(--ok);
+  background: color-mix(in srgb, var(--ok) 16%, transparent);
+}
+
+.quest__text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.quest__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.quest.is-done .quest__title {
+  color: var(--ink-3);
+}
+
+.quest__hint {
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+.quest__side {
+  display: grid;
+  justify-items: end;
+  gap: 2px;
+  font-size: 0.75rem;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.quest__xp {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.quest.is-done .quest__xp {
+  color: var(--ink-3);
+}
+
+/* ---------- Streak ---------- */
+
+.streak__count {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.streak__number {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.streak__week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.streak__day {
+  display: grid;
+  place-items: center;
+  height: 32px;
+  border: 1px solid var(--line);
+  color: var(--ok);
+  font-size: 0.85rem;
+}
+
+.streak__day.is-on {
+  border-color: var(--ok);
+  background: color-mix(in srgb, var(--ok) 14%, transparent);
+}
+
+.streak__day.is-today {
+  border-color: var(--amber);
+}
+
+/* ---------- Recent and the list of ways to earn ---------- */
+
+.profile-recent__what {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.profile-recent__when {
+  font-size: 0.75rem;
+  color: var(--ink-3);
+}
+
+.how-list > li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.how-list__text {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.how-list__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.how-list__hint {
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+
+.how-list .level-recent__amount {
+  align-self: start;
+  white-space: nowrap;
+}
+
+@media (max-width: 479px) {
+  .quest {
+    grid-template-columns: 22px minmax(0, 1fr);
+  }
+
+  .quest__side {
+    grid-column: 2;
+    grid-auto-flow: column;
+    justify-content: start;
+    gap: 10px;
+  }
+}
+
+/* Change username, under the identity card in the crew panel. */
+.rename {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+}

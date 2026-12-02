@@ -1,0 +1,60 @@
+# Builds the site and publishes it to GitHub Pages, only when started by hand
+# (Actions → Deploy → Run workflow). The live site is hosted on Render.
+# First time: Repo → Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# Supabase settings go in Repo → Settings → Secrets and variables → Actions → Variables
+# (SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY). They are not secret; leave them out
+# and the site builds with the forum in demo mode.
+
+name: Deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    # The site lives in site/; every command runs there.
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Use package-lock.json when it is in the repo, otherwise install fresh.
+      - name: Install
+        run: if [ -f package-lock.json ]; then npm ci; else npm install; fi
+
+      - name: Build
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

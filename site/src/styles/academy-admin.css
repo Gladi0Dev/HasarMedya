@@ -1,0 +1,170 @@
+/* Academy editor in the admin panel (admin/AcademyTab.tsx). */
+
+.academy-admin .collection__editor {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.academy-admin .collection__toolbar {
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Two short fields side by side when there is room. */
+.acad-admin__pair {
+  display: grid;
+  gap: 18px;
+}
+
+@media (min-width: 640px) {
+  .acad-admin__pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.academy-admin__discard {
+  position: sticky;
+  top: calc(var(--bar-h) + 8px);
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--signal);
+  background: rgba(11, 18, 32, 0.96);
+}
+
+.academy-admin__lesson-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acad-admin__body {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.acad-admin__textarea {
+  min-height: 16rem;
+  font-family: inherit;
+}
+
+.acad-admin__preview {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px dashed var(--line-strong);
+  overflow-wrap: anywhere;
+}
+
+.acad-admin__preview img {
+  max-width: 100%;
+  height: auto;
+}
+
+.acad-admin__quiz {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.acad-admin__quiz legend {
+  padding: 0;
+}
+
+.acad-admin__question {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: rgba(11, 18, 32, 0.45);
+}
+
+.acad-admin__question-title {
+  padding: 0 6px;
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+
+.acad-admin__question-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.acad-admin__options {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acad-admin__option {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.acad-admin__option input[type='radio'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--phosphor);
+}
+
+/* Turkish and English option texts stack on a phone and sit side by side from 640px. */
+.acad-admin__option-text {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  .acad-admin__option-text {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.acad-admin__option-text .input {
+  min-width: 0;
+}
+
+/* Cover picker in the course and lesson forms. */
+.cover-field {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cover-field__preview {
+  display: grid;
+  gap: 4px;
+  max-width: 20rem;
+  margin: 0;
+}
+
+.cover-field__preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.cover-field__preview figcaption {
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}

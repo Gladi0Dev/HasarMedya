@@ -1,0 +1,55 @@
+# Notlar ve plan belgeleri git'e girmez, süreç bize özel kalır (2026-11-15).
+*.md
+
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+*.log
+.DS_Store
+
+# Thesis source documents: private, never pushed.
+Resources/
+
+# Thesis drafts and figures: private, never pushed.
+tez/
+
+# Claude and assistant files: never pushed (2026-12-02).
+.claude/
+**/.claude/
+CLAUDE*
+**/CLAUDE*
+
+# Office documents and reports: coursework, not source code.
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+site/docs/
+
+# Tool output and editor folders.
+coverage/
+test-results/
+playwright-report/
+.vite/
+.vscode/
+.idea/
+*.tmp
+# Text documents and notes stay local.
+*.txt
+*.rtf
+*.odt
+*.ods
+*.odp
+*.xls
+*.xlsx
+*.csv
+*.pages
+*.key
+# Agent and editor files.
+AGENTS*
+**/AGENTS*
+.cursor/
+.aider*

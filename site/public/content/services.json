@@ -1,0 +1,46 @@
+[
+  {
+    "id": "dubbing",
+    "name": {
+      "en": "Dubbing & voice acting",
+      "tr": "Dublaj ve seslendirme"
+    },
+    "description": {
+      "en": "Turkish dubbing for animation, anime, series and ads, from character voice design to lip sync.",
+      "tr": "Animasyon, anime, dizi ve reklam için Türkçe dublaj; karakter sesi tasarımından senkrona kadar."
+    }
+  },
+  {
+    "id": "localization",
+    "name": {
+      "en": "Game localization",
+      "tr": "Oyun lokalizasyonu"
+    },
+    "description": {
+      "en": "Text translation, glossaries and in-game voice work. Visual novels included.",
+      "tr": "Metin çevirisi, terim listesi ve oyun içi seslendirme. Görsel romanlar dahil."
+    }
+  },
+  {
+    "id": "podcast",
+    "name": {
+      "en": "Podcast & stream production",
+      "tr": "Podcast ve yayın prodüksiyonu"
+    },
+    "description": {
+      "en": "Recording, editing, mixing and delivery ready to publish.",
+      "tr": "Kayıt, kurgu, miks ve yayına hazır teslim."
+    }
+  },
+  {
+    "id": "sound-design",
+    "name": {
+      "en": "Sound design",
+      "tr": "Ses tasarımı"
+    },
+    "description": {
+      "en": "Interface sounds, effects and ambience recordings.",
+      "tr": "Arayüz sesleri, efekt ve atmosfer kayıtları."
+    }
+  }
+]

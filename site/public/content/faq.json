@@ -1,0 +1,338 @@
+[
+  {
+    "id": "what-is-hasar",
+    "question": {
+      "en": "What is HasarMedya?",
+      "tr": "HasarMedya nedir?"
+    },
+    "keywords": {
+      "en": "about, who are you, what is this site",
+      "tr": "hakkında, siz kimsiniz, bu site ne"
+    },
+    "answer": {
+      "en": "HasarMedya is the signature site of the Kalıcı Hasar dubbing crew: a workshop for voice actors, writers, translators and players, with a forum, a game wizard, trivia and an Academy section (Hasar Academy) of short courses.",
+      "tr": "HasarMedya, Kalıcı Hasar dublaj ekibinin imza sitesi: seslendirmenler, yazarlar, çevirmenler ve oyuncular için forumu, oyun sihirbazı, triviası ve Hasar Academy derslerinin bulunduğu Akademi bölümü olan bir atölye."
+    }
+  },
+  {
+    "id": "order-dub",
+    "question": {
+      "en": "How can I order a dub or voice-over?",
+      "tr": "Dublaj ya da seslendirme nasıl sipariş ederim?"
+    },
+    "keywords": {
+      "en": "hire, quote, work with you, project, commission, offer",
+      "tr": "teklif, iş, proje, çalışmak, sipariş, anlaşma, seslendirme yaptırmak"
+    },
+    "answer": {
+      "en": "Write to the crew with the project type, length (minutes or word count), languages and your deadline. They reply with a quote and a schedule.",
+      "tr": "Ekibe projenin türünü, uzunluğunu (dakika ya da kelime sayısı), dilleri ve teslim tarihini yaz. Sana fiyat ve takvimle dönerler."
+    }
+  },
+  {
+    "id": "price",
+    "question": {
+      "en": "How much does it cost?",
+      "tr": "Fiyatlarınız ne kadar?"
+    },
+    "keywords": {
+      "en": "price, pricing, fee, rate, budget, cost, charge",
+      "tr": "fiyat, ücret, ne kadar, bütçe, tarife, para"
+    },
+    "answer": {
+      "en": "Prices depend on length, number of voices and usage rights, so there is no fixed list. Send the details by e-mail and you'll get a quote.",
+      "tr": "Fiyat; süreye, ses sayısına ve kullanım haklarına göre değişir, sabit bir liste yok. Ayrıntıları e-postayla gönderirsen teklif alırsın."
+    }
+  },
+  {
+    "id": "turnaround",
+    "question": {
+      "en": "How long does a project take?",
+      "tr": "Bir proje ne kadar sürer?"
+    },
+    "keywords": {
+      "en": "deadline, delivery, time, how fast, schedule, how soon, how quickly, finish, ready, complete, long",
+      "tr": "teslim, süre, ne zaman, kaç gün, takvim, ne kadar zamanda, kaç günde, bitirmek, hazır, uzun mu sürer"
+    },
+    "answer": {
+      "en": "A short ad or trailer usually takes a few days; an episode or a game with many lines takes weeks. The schedule is agreed with the quote.",
+      "tr": "Kısa bir reklam ya da fragman genelde birkaç gün sürer; bir bölüm ya da çok replikli bir oyun haftalar alır. Takvim teklifle birlikte netleşir."
+    }
+  },
+  {
+    "id": "translate-game",
+    "question": {
+      "en": "Can you translate or localize my game into Turkish?",
+      "tr": "Oyunumu Türkçeye çevirebilir ya da lokalize edebilir misiniz?"
+    },
+    "keywords": {
+      "en": "translate, translation, localize, localization, turkish version, subtitles",
+      "tr": "çeviri, çevirmek, türkçe, yerelleştirme, lokalizasyon, altyazı, türkçeleştirme"
+    },
+    "answer": {
+      "en": "Yes, game localization is one of our services: text translation, glossaries and in-game voice work. Send the crew your word count and platform for a quote.",
+      "tr": "Evet, oyun lokalizasyonu hizmetlerimizden biri: metin çevirisi, terim listesi ve oyun içi seslendirme. Teklif için ekibe kelime sayısını ve platformu gönder."
+    }
+  },
+  {
+    "id": "join-crew",
+    "question": {
+      "en": "How can I join the crew?",
+      "tr": "Ekibe nasıl katılabilirim?"
+    },
+    "keywords": {
+      "en": "casting, audition, apply, voice actor, demo reel, job, work in your team, work with your team, join your team, work for you",
+      "tr": "kast, seçme, başvuru, katılmak, katılırım, katıl, seslendirmen olmak, demo, iş ilanı, ekibinizde çalışmak, ekibe girmek, ekipte yer almak, seslendirmen olarak çalışmak"
+    },
+    "answer": {
+      "en": "Casting calls are posted in the forum's voice acting category. You can also send a short demo reel to the crew by e-mail.",
+      "tr": "Kast duyuruları forumun seslendirme kategorisinde paylaşılır. Kısa bir demo kaydını e-postayla ekibe de gönderebilirsin."
+    },
+    "link": "/forum"
+  },
+  {
+    "id": "forum-sign-in",
+    "question": {
+      "en": "How do I sign in to the forum?",
+      "tr": "Foruma nasıl giriş yaparım?"
+    },
+    "keywords": {
+      "en": "login, account, register, discord, sign up",
+      "tr": "giriş, girmek, hesap, üye olmak, kayıt, discord, oturum"
+    },
+    "answer": {
+      "en": "Use \"Sign in with Discord\" in the crew panel at the top right. There's no separate registration or password.",
+      "tr": "Sağ üstteki mürettebat panelinden \"Discord ile giriş\"i kullan. Ayrı bir kayıt formu ya da şifre yok."
+    },
+    "link": "/forum"
+  },
+  {
+    "id": "game-pick",
+    "question": {
+      "en": "Can you recommend a game?",
+      "tr": "Bana bir oyun önerir misin?"
+    },
+    "keywords": {
+      "en": "recommend, suggestion, what to play, wizard, game",
+      "tr": "öneri, ne oynasam, oyun tavsiyesi, sihirbaz, oyun"
+    },
+    "answer": {
+      "en": "The game wizard asks about your platform, mood and time, then suggests games picked by the crew.",
+      "tr": "Oyun sihirbazı platformunu, ruh halini ve vaktini sorup ekibin seçtiği oyunlardan öneriler sunar."
+    },
+    "link": "/wizard"
+  },
+  {
+    "id": "privacy",
+    "question": {
+      "en": "What personal data do you keep?",
+      "tr": "Hangi kişisel verilerimi tutuyorsunuz?"
+    },
+    "keywords": {
+      "en": "privacy, gdpr, data, delete account",
+      "tr": "gizlilik, kvkk, veri, hesabımı sil, kişisel bilgi"
+    },
+    "answer": {
+      "en": "Only your Discord ID, username, display name and avatar, plus what you post in the forum. You can delete your account from the crew panel. The conversation itself stays in your browser, but when E.V.A answers with AI, the question you ask and the matching site information are sent to Groq, a US company, to write the answer; personal data such as e-mail addresses and phone numbers is removed first, and you can switch the AI off in the chat. The questions may also be saved anonymously for up to 90 days to improve the answers: no account or name is attached.",
+      "tr": "Yalnızca Discord kimliğin, kullanıcı adın, görünen adın ve avatarın, bir de forumda yazdıkların. Hesabını mürettebat panelinden silebilirsin. Sohbetin kendisi yalnızca tarayıcında kalır, ama E.V.A yapay zekâyla cevap verirken sorduğun soru ve eşleşen site bilgileri, cevabı yazmak için ABD’li bir şirket olan Groq’a gönderilir; önce e-posta, telefon gibi kişisel veriler silinir ve yapay zekâyı sohbetten kapatabilirsin. Sorular ayrıca cevapları iyileştirmek için en fazla 90 gün anonim olarak saklanabilir: hesabın ya da adın eklenmez."
+    }
+  },
+  {
+    "id": "languages",
+    "question": {
+      "en": "Which languages do you work in?",
+      "tr": "Hangi dillerde çalışıyorsunuz?"
+    },
+    "keywords": {
+      "en": "language, languages, turkish, english, which language, other languages, subtitles",
+      "tr": "dil, diller, türkçe, ingilizce, hangi dil, başka dil, çeviri dili"
+    },
+    "answer": {
+      "en": "The crew dubs and localizes into Turkish, and the site and this chat speak Turkish and English. For any other language pair, write to the crew and they will tell you if it is possible.",
+      "tr": "Ekip Türkçe dublaj ve lokalizasyon yapar; site ve bu sohbet Türkçe ile İngilizce konuşur. Başka bir dil çifti için ekibe yaz, mümkün olup olmadığını söylerler."
+    }
+  },
+  {
+    "id": "revisions",
+    "question": {
+      "en": "Can I ask for changes after you deliver?",
+      "tr": "Teslimden sonra değişiklik isteyebilir miyim?"
+    },
+    "keywords": {
+      "en": "revision, revisions, changes, feedback, redo, retake, correction, edit",
+      "tr": "revizyon, düzeltme, değişiklik, geri bildirim, tekrar kayıt, yeniden çekim, hata, beğenmedim"
+    },
+    "answer": {
+      "en": "Revisions and feedback rounds are agreed together with the quote, so you know up front what is included. Tell the crew what you want changed and they will go from there.",
+      "tr": "Revizyon ve geri bildirim turları teklifle birlikte kararlaştırılır; kapsamı baştan bilirsin. Neyin değişmesini istediğini ekibe yaz, oradan devam ederler."
+    }
+  },
+  {
+    "id": "file-formats",
+    "question": {
+      "en": "What files do I need to send?",
+      "tr": "Hangi dosyaları göndermem gerekiyor?"
+    },
+    "keywords": {
+      "en": "file, files, format, formats, script, video, text, send, upload, material, source",
+      "tr": "dosya, dosyalar, format, senaryo, metin, video, göndermek, materyal, kaynak"
+    },
+    "answer": {
+      "en": "Send what you have: the script or text, the video or build if there is one, and any notes on names and terms. The crew will tell you if they need it in another format.",
+      "tr": "Elindekini gönder: senaryo ya da metin, varsa video ya da oyun sürümü, bir de isim ve terimlerle ilgili notların. Başka bir biçimde lazımsa ekip söyler."
+    }
+  },
+  {
+    "id": "indie-developers",
+    "question": {
+      "en": "Do you work with indie developers?",
+      "tr": "Bağımsız geliştiricilerle çalışıyor musunuz?"
+    },
+    "keywords": {
+      "en": "indie, independent, small studio, developer, game developer, small team, solo dev",
+      "tr": "bağımsız, indie, küçük stüdyo, geliştirici, oyun geliştirici, küçük ekip, tek kişilik"
+    },
+    "answer": {
+      "en": "Yes. Game localization covers text translation, glossaries and in-game voice work, visual novels included. Send the crew your word count and platform for a quote.",
+      "tr": "Evet. Oyun lokalizasyonu metin çevirisi, terim listesi ve oyun içi seslendirmeyi kapsar, görsel romanlar dahil. Teklif için ekibe kelime sayını ve platformu gönder."
+    }
+  },
+  {
+    "id": "sound-design",
+    "question": {
+      "en": "Do you do sound design?",
+      "tr": "Ses tasarımı yapıyor musunuz?"
+    },
+    "keywords": {
+      "en": "sound design, sound effects, effects, ambience, interface sounds, sfx, audio",
+      "tr": "ses tasarımı, ses efekti, efekt, atmosfer, arayüz sesleri, sfx, ses"
+    },
+    "answer": {
+      "en": "Yes. Sound design covers interface sounds, effects and ambience recordings. Write to the crew with what you need.",
+      "tr": "Evet. Ses tasarımı arayüz seslerini, efektleri ve atmosfer kayıtlarını kapsar. İhtiyacını ekibe yaz."
+    }
+  },
+  {
+    "id": "podcast",
+    "question": {
+      "en": "Can you produce my podcast or stream?",
+      "tr": "Podcast ya da yayınımı yapabilir misiniz?"
+    },
+    "keywords": {
+      "en": "podcast, stream, streaming, recording, editing, mixing, mix, publish",
+      "tr": "podcast, yayın, yayıncı, kayıt, kaydı, kayıt yapmak, kurgu, miks, yayına hazır, prodüksiyon"
+    },
+    "answer": {
+      "en": "Podcast and stream production covers recording, editing, mixing and delivery ready to publish.",
+      "tr": "Podcast ve yayın prodüksiyonu kayıt, kurgu, miks ve yayına hazır teslimi kapsar."
+    }
+  },
+  {
+    "id": "forum-free",
+    "question": {
+      "en": "Is the forum free to join?",
+      "tr": "Foruma katılmak bedava mı?"
+    },
+    "keywords": {
+      "en": "free, free of charge, membership, join forum, is it free",
+      "tr": "ücretsiz, bedava, üyelik, foruma katılmak, parasız mı"
+    },
+    "answer": {
+      "en": "Joining takes nothing more than signing in with Discord from the crew panel; the site does not ask for payment or a separate registration.",
+      "tr": "Katılmak için mürettebat panelinden Discord ile giriş yapman yeter; site ödeme ya da ayrı bir kayıt istemez."
+    },
+    "link": "/forum"
+  },
+  {
+    "id": "report-post",
+    "question": {
+      "en": "How do I report a post or a problem?",
+      "tr": "Bir gönderiyi ya da sorunu nasıl bildiririm?"
+    },
+    "keywords": {
+      "en": "report, complain, abuse, spam, inappropriate, problem, moderation, flag",
+      "tr": "şikayet, bildirmek, rapor, spam, uygunsuz, sorun, moderasyon, küfür"
+    },
+    "answer": {
+      "en": "Use the \"Report\" button under the post. Moderators review every report and can hide the post. For anything urgent, you can also write to the crew.",
+      "tr": "Gönderinin altındaki \"Bildir\" düğmesini kullan. Moderatörler her bildirime bakar ve gerekirse gönderiyi gizler. Acil bir durumda ekibe de yazabilirsin."
+    }
+  },
+  {
+    "id": "delete-account",
+    "question": {
+      "en": "How do I delete my account?",
+      "tr": "Hesabımı nasıl silerim?"
+    },
+    "keywords": {
+      "en": "delete account, remove account, close account, erase, leave, remove my data",
+      "tr": "hesabı sil, hesabımı sil, hesap silme, hesabı kapat, verilerimi sil, ayrılmak"
+    },
+    "answer": {
+      "en": "You can delete your account yourself from the crew panel at the top right.",
+      "tr": "Hesabını sağ üstteki mürettebat panelinden kendin silebilirsin."
+    }
+  },
+  {
+    "id": "contact-email",
+    "question": {
+      "en": "How can I contact the crew?",
+      "tr": "Ekibe nasıl ulaşırım?"
+    },
+    "keywords": {
+      "en": "contact, email, e-mail, mail, write, reach, address, support, human",
+      "tr": "iletişim, e-posta, eposta, mail, yazmak, ulaşmak, adres, destek, insan"
+    },
+    "answer": {
+      "en": "Write to the crew by e-mail; a person reads every message. Use the \"Write to the crew\" button in this chat to start one.",
+      "tr": "Ekibe e-postayla yaz; her mesajı bir insan okur. Başlamak için bu sohbetteki \"Ekibe yaz\" düğmesini kullanabilirsin."
+    }
+  },
+  {
+    "id": "trivia",
+    "question": {
+      "en": "What is the trivia?",
+      "tr": "Trivia nedir?"
+    },
+    "keywords": {
+      "en": "trivia, quiz, questions, game, play, test",
+      "tr": "trivia, quiz, bilgi yarışması, soru, oyna, test"
+    },
+    "answer": {
+      "en": "Trivia is a quick round of questions on games, voice acting and the studio.",
+      "tr": "Trivia; oyunlar, seslendirme ve stüdyo üzerine kısa bir soru turu."
+    },
+    "link": "/trivia"
+  },
+  {
+    "id": "visual-novel",
+    "question": {
+      "en": "Do you localize visual novels?",
+      "tr": "Görsel romanları yerelleştiriyor musunuz?"
+    },
+    "keywords": {
+      "en": "visual novel, vn, text game, story game, renpy",
+      "tr": "görsel roman, visual novel, hikaye oyunu, metin oyunu"
+    },
+    "answer": {
+      "en": "Yes, visual novels are included in game localization: text translation, glossaries and voice work.",
+      "tr": "Evet, görsel romanlar oyun lokalizasyonuna dahil: metin çevirisi, terim listesi ve seslendirme."
+    }
+  },
+  {
+    "id": "listen-demo",
+    "question": {
+      "en": "Where can I hear the crew's voices?",
+      "tr": "Ekibin seslerini nereden dinleyebilirim?"
+    },
+    "keywords": {
+      "en": "listen, hear, voice samples, demo, sample, audio, voice lines",
+      "tr": "dinle, dinlemek, ses örneği, demo, örnek, ses kaydı, replik"
+    },
+    "answer": {
+      "en": "On the home page, rest the pointer on the sound wave for a moment, or use \"Listen to the crew\", and a random voice line from the crew plays. Past projects are in the \"Our work\" window.",
+      "tr": "Ana sayfada ses dalgasının üzerinde bir süre dur ya da \"Ekipten bir ses dinle\"ye dokun; ekipten rastgele bir replik çalar. Geçmiş işler \"İşlerimiz\" penceresinde."
+    },
+    "link": "/works"
+  }
+]
